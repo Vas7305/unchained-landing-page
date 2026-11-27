@@ -24,12 +24,12 @@ export interface ProductDownload {
 }
 
 export const productDownloads: Record<string, ProductDownload> = {
-  // The signed release APK (1.6.3), as built from the Merxis repository. The app's
+  // The signed release APK (1.6.5), as built from the Merxis repository. The app's
   // in-app updater downloads this same file via merxispos.com/descargar/MerxisPOS.apk.
   'merxis-pos': {
     href: '/downloads/merxis/MerxisPOS.apk',
     label: 'download.merxis-pos.android',
-    bytes: 6_979_011,
+    bytes: 6_981_047,
   },
   // The signed Cuba release APK (1.0.8), as built from the Kairos repository. The app's
   // in-app updater reads kairos-update.json next to it.
